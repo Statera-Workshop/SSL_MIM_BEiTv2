@@ -1,0 +1,17 @@
+{
+ "name": "sslb_beit_v2",
+ "group": "SSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8897,
+ "chance": 0.5308,
+ "first10_loss": 4.87416,
+ "last10_loss": 1.79119,
+ "gpu_h": 0.041,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:16",
+ "notes": "BEiT v2 (Peng et al. 2022): blockwise masking 40 %, predict the semantic visual token of masked patches; tokenizer = VQ-KD reduced to a k-means codebook (512) of the teacher's patch features; pre-training 4000 steps x 128 crops; probe on 26716 / 6699 crops; seed 777"
+}
